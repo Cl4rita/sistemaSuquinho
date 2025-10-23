@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/login.js" defer></script>
+    <title>Sistema de Suco</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./html/cliente.html">Cliente</a>
+            <a href="./html/suco.html">Suco</a>
+            <a href="./html/estoque.html">Estoque</a>
+            <a href="./index.html"><button id="logout">Sair</button></a>
+            <a>Nome: <span id="nomeCli"> </span></a>
+        </nav>
+    </header>
+    <main>
+        <h1>Login do Sistema</h1>
+        <br>
+        <form>
+            <label for="id">Insira teu código</label><br>
+            <input type="number" id="id" placeholder="12"><br><br>
+
+            <label for="senha">Insira tua senha</label><br>
+            <input type="text" id="senha" placeholder="minhasenha123"><br><br>
+            
+            <button type="submit" id="login">Login</button><br>
+        </form>
+        <br>
+        <p>
+            <a href="./html/cliente.html"><span>Não tenho cadastro</span></a>
+        </p>
+        <br><br>
+        <div id="res"></div>
+    </main>
+</body>
+</html>

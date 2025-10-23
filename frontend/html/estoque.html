@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/cadastrarEst.js" defer></script>
+    <title>Sistema de Suco</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Principal</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Listagem de Suco</h1>
+        <br>
+        <button id="lisEst">Listar</button><br><br>
+        <div id="centralizar">
+        <div id="resLis"></div>
+        </div>
+        <br>
+        <h2>Cadastrar o Estoque</h2>
+        <br>
+        <form>
+            <label for="idCliente">Insira o código do cliente</label><br>
+            <input type="number" id="idCliente" placeholder="2"><br><br>
+
+            <label for="idSuco">Insira o código do suco</label><br>
+            <input type="number" id="idSuco" placeholder="3"><br><br>
+            
+            <label for="tipo">Insira se é compra ou venda</label><br>
+            <select id="tipo">
+                <option value="ENTRADA">Compra +</option>
+                <option value="SAIDA">Venda -</option>
+            </select>
+            <br><br>
+
+            <label for="data">Insira a data</label><br>
+            <input type="date" id="data"><br><br>
+
+            <label for="movimentacao">Insira a quantidade</label><br>
+            <input type="text" id="movimentacao" placeholder="50"><br><br>
+
+            <button type="submit" id="cadEst">Cadastrar</button><br>
+        </form>
+        <br>
+        <div id="res"></div>
+    </main>
+</body>
+</html>

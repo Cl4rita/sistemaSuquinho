@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/cadastrarSuco.js" defer></script>
+    <title>Sistema de Suco</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Principal</a>
+            <a href="./consultarSuco.html">Consultar</a>
+            <a href="./atualizarSuco.html">Atualizar/Apagar</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Listagem de Suco</h1>
+        <br>
+        <button id="lisSuco">Listar</button><br><br>
+        <div id="centralizar">
+        <div id="resLis"></div>
+        </div>
+        <br>
+        <h2>Cadastrar de Suco</h2>
+        <br>
+        <form>
+            <label for="sabor">Insira o sabor</label><br>
+            <select id="sabor">
+                <option value="ABACAXI">Abacaxi</option>
+                <option value="BANANA">Banana</option>
+                <option value="CRANBERRY">Cranberry</option>
+                <option value="FRAMBOESA">Framboesa</option>
+                <option value="LARANJA">Laranja</option>
+                <option value="MORANGO">Morango</option>
+            </select><br><br>
+
+            <label for="marca">Insira a marca</label><br>
+            <input type="text" id="marca" placeholder="Del Valle"><br><br>
+
+            <label for="preco">Insira o preço</label><br>
+            <input type="number" id="preco" placeholder="6"><br><br>
+
+            <button type="submit" id="cadSuco">Cadastrar</button><br>
+        </form>
+        <br>
+        <div id="res"></div>
+    </main>
+</body>
+</html>

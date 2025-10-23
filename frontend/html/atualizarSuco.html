@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/atualizarSuco.js" defer></script>
+    <title>Sistema de Suco</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Principal</a>
+            <a href="./suco.html">Cadastrar</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Atualizar o Suco</h1>
+        <br>
+        <form>
+            <label for="id">Insira o código</label><br>
+            <input type="number" id="id" placeholder="1"><br><br>
+            
+            <label for="sabor">Insira o sabor</label><br>
+            <select id="sabor">
+                <option value="ABACAXI">Abacaxi</option>
+                <option value="BANANA">Banana</option>
+                <option value="CRANBERRY">Cranberry</option>
+                <option value="FRAMBOESA">Framboesa</option>
+                <option value="LARANJA">Laranja</option>
+                <option value="MORANGO">Morango</option>
+            </select><br><br>
+
+            <label for="marca">Insira a marca</label><br>
+            <input type="text" id="marca" placeholder="Del Valle"><br><br>
+
+            <label for="preco">Insira o preço</label><br>
+            <input type="number" id="preco" placeholder="6"><br><br>
+            
+            <button type="submit" id="atuaSuco">Atualizar</button><br>
+        </form>
+        <br>
+        <div id="res"></div>
+        <br>
+        <h1>Apagar o Suco</h1>
+        <br>
+        <form>
+            <label for="ids">Insira teu código</label><br>
+            <input type="number" id="ids" placeholder="1"><br><br>
+
+            <button type="submit" id="apagSuco">Apagar</button><br>
+            </form>
+            <br>
+        <div id="resApg"></div>
+    </main>
+</body>
+</html>
